@@ -1,0 +1,16 @@
+{
+  "name": "auto-accept-bot",
+  "private": true,
+  "scripts": { "deploy": "wrangler deploy" },
+  "devDependencies": { "wrangler": "^4.0.0" },
+  "cloudflare": {
+    "bindings": {
+      "BOT_TOKEN": { "description": "The bot's token from @BotFather" },
+      "SETUP_KEY": { "description": "A long password you make up, letters and numbers only" },
+      "SUDO": { "description": "Your own Telegram ID number, for /users, /bcast and /fcast. Put a space between several" },
+      "CHID": { "description": "ID of the channel people must join before using /start, such as -1001234567890" },
+      "FSUB": { "description": "Username of that same channel, without the @" },
+      "DB": { "description": "Stores the list of users and groups" }
+    }
+  }
+}
